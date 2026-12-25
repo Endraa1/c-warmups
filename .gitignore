@@ -57,3 +57,4 @@ dkms.conf
 stats/stats
 reverse_words/reverse_words
 ascii_box/ascii_box
+guess/guess
